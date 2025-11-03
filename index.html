@@ -1,0 +1,539 @@
+<html lang="en">
+    <head>
+
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Student Profiles</title>
+        <meta name="description" content="Explore the profiles of our talented students.">
+        <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@300;400;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    </head>
+    <body>
+        <video autoplay muted loop playsinline id="bg-video">
+            <source src="vid1.mp4" type="video/mp4">
+        </video>
+        <header>
+
+            <div class="wrap">
+                <a class="brand" href="#top">
+                    <img src="profile.png" alt="Logo">
+                    <b>Student Profiles</b>                   
+                </a>
+                <nav>
+                    <a class="nav-link" href="#top">Home</a>
+                    <a class="nav-link" href="#students">Students</a>
+                    <a class="btn" href="career.html">Career Interest</a>
+                    <a class="nav-link" href="#gallery">Gallery</a>
+                    <a class="nav-link" href="#developer">Developer</a>
+                    <a class="nav-link" href="#about">About</a>
+                    <a class="nav-link" href="#contact">Contact</a>
+                </nav>
+            </div>
+        </header>
+        <main>
+            <section class="hero" id="top">
+                <h1>“Discover the stories behind every student, one profile at a time!”</h1>
+                <p>
+                    Welcome to our Student Directory! 🎓 <br>
+                    Here you can explore profiles of all our amazing students.<br>
+                    Knew their age, course, and discover something interesting about each of them.<br>
+                    Use the search bar or filter by course to find the students you want to know more about.
+                </p>
+            </section>
+
+            <h2 id="students">Students</h2>
+            <div class="controls">
+                <input type="text" id="search-bar" placeholder="Search students by name..." />   
+                <button type="button" onclick="toggleAddForm()">+ Add New Student</button>
+            </div>
+
+
+            <section id="add-student" class="form-panel" style="display: none;">
+                <h3>Add New Student</h3>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="new-name">Full Name</label>
+                        <input type="text" id="new-name" placeholder="Enter full name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="new-student-number">Student Number</label>
+                        <input type="text" id="new-student-number" placeholder="e.g. 2025-001">
+                    </div>
+                    <div class="form-group">
+                        <label for="new-age">Age</label>
+                        <input type="number" id="new-age" placeholder="Enter age">
+                    </div>
+                    <div class="form-group">
+                        <label for="new-year">Year / Term</label>
+                        <input type="text" id="new-year" placeholder="e.g. 3rd Year">
+                    </div>
+                    <div class="form-group">
+                        <label for="new-course">Course / Program</label>
+                        <input type="text" id="new-course" placeholder="Enter course name">
+                    </div>
+                    <div class="form-group">
+                        <label for="new-dob">Date of Birth</label>
+                        <input type="date" id="new-dob">
+                    </div>
+                    <div class="form-group">
+                        <label for="new-gender">Gender</label>
+                        <input type="text" id="new-gender" placeholder="Enter gender">
+                    </div>
+                    <div class="form-group">
+                        <label for="new-contact">Contact Number</label>
+                        <input type="text" id="new-contact" placeholder="e.g. +63 912 345 6789">
+                    </div>
+                    <div class="form-group full-width">
+                        <label for="new-email">Email Address</label>
+                        <input type="email" id="new-email" placeholder="Enter email">
+                    </div>
+                    <div class="form-group full-width">
+                        <label for="new-address">Address</label>
+                        <input type="text" id="new-address" placeholder="Enter full address">
+                    </div>
+                    <div class="form-group full-width">
+                        <label for="new-skills">Skills / Talents</label>
+                        <input type="text" id="new-skills" placeholder="e.g. Coding, Web Design">
+                    </div>
+                    <div class="form-group full-width">
+                        <label for="new-hobbies">Hobbies / Interests</label>
+                        <input type="text" id="new-hobbies" placeholder="e.g. Drawing, Gaming">
+                    </div>
+                    <div class="form-group full-width">
+                        <label for="new-achievements">Achievements / Awards</label>
+                        <input type="text" id="new-achievements" placeholder="e.g. Best in Tech Fair">
+                    </div>
+                    <div class="form-group full-width">
+                        <label for="new-motto">Motto / Life Quote</label>
+                        <input type="text" id="new-motto" placeholder="Enter motto or quote">
+                    </div>
+                    <div class="form-group full-width">
+                        <label for="new-img">Image URL</label>
+                        <input type="text" id="new-img" placeholder="https://...">
+                    </div>
+
+                    <div class="form-group full-width">
+                        <h4>Educational Background</h4>
+                    </div>
+                    <div class="form-group">
+                        <label for="new-elementary">Elementary School</label>
+                        <input type="text" id="new-elementary" placeholder="School – Year graduated">
+                    </div>
+                    <div class="form-group">
+                        <label for="new-junior">Junior High School</label>
+                        <input type="text" id="new-junior" placeholder="School – Year graduated">
+                    </div>
+                    <div class="form-group">
+                        <label for="new-senior">Senior High School</label>
+                        <input type="text" id="new-senior" placeholder="School – Strand – Year">
+                    </div>
+                    <div class="form-group">
+                        <label for="new-college">College / Current Level</label>
+                        <input type="text" id="new-college" placeholder="School / Level – Year">
+                    </div>
+                    <div class="form-group full-width">
+                        <label for="new-reason">Why do you choose this course</label>
+                        <textarea id="new-reason" rows="2" placeholder="Enter reason or fun fact"></textarea>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label>Career Interests (Select all that apply)</label>
+                        <div class="career-options">
+                            <label><input type="checkbox" value="Software Development"> Software Development</label><br>
+                            <label><input type="checkbox" value="Database and Systems Administration"> Database and Systems Administration</label><br>
+                            <label><input type="checkbox" value="Cybersecurity"> Cybersecurity</label><br>
+                            <label><input type="checkbox" value="Artificial Intelligence and Machine Learning"> Artificial Intelligence and Machine Learning</label><br>
+                            <label><input type="checkbox" value="Networking and Cloud Computing"> Networking and Cloud Computing</label><br>
+                            <label><input type="checkbox" value="Data Science and Analytics"> Data Science and Analytics</label><br>
+                            <label><input type="checkbox" value="Web and UX/UI Design"> Web and UX/UI Design</label><br>
+                            <label><input type="checkbox" value="IT Support and Technical Services"> IT Support and Technical Services</label><br>
+                            <label><input type="checkbox" value="Research and Education"> Research and Education</label><br>
+                            <label><input type="checkbox" value="Entrepreneurship and Innovation"> Entrepreneurship and Innovation</label>
+                        </div>
+                    </div>
+                </div>
+            
+                <div class="form-footer">
+                    <button type="button" class="btn-secondary" onclick="toggleAddForm()">Cancel</button>
+                    <button type="button" class="btn-primary" onclick="addStudent()">Add Student</button>
+                </div>
+            </section>
+
+            <div class="tabs">
+                <button class="tab-btn active" onclick="filterProfiles('all', event)">All</button>
+                <button class="tab-btn" onclick="filterProfiles('IT', event)">IT</button>
+                <button class="tab-btn" onclick="filterProfiles('CS', event)">CS</button>
+        </div>
+
+       <div class="grid" id="profile-grid">
+            <div class="card"
+                 data-course="IT"
+                 data-full='{"student_number":"2025-001","dob":"2005-01-15","gender":"Female","address":"123 Main St","email":"jenilyn@example.com","contact":"09171234567","skills":"Coding, Web Design","hobbies":"Drawing, Gaming","achievements":"Best in Tech Fair","motto":"Never stop learning","education":{"elementary":"ABC Elementary – 2017","junior":"XYZ Junior High – 2021","senior":"LMN Senior High – STEM – 2023","college":"Currently IT College – Present"},"reason":"Because I love technology"}'>
+                <img src="student1.png" alt="Ana Santos">
+                <div class="pad">
+                    <h3 class="title">Ana Santos</h3>
+                    <p class="meta">Age: 19 | 3rd Year</p>
+                    <p>Course: IT</p>
+                </div>
+            </div>
+
+            <div class="card"
+                 data-course="CS"
+                 data-full='{"student_number":"2025-002","dob":"2004-09-10","gender":"Male","address":"456 Elm St","email":"mark@example.com","contact":"09179876543","skills":"AI, Robotics","hobbies":"Chess, Coding","achievements":"Robotics Champion","motto":"Code your dreams","education":{"elementary":"DEF Elementary – 2016","junior":"UVW Junior High – 2020","senior":"OPQ Senior High – STEM – 2022","college":"Currently CS College – Present"},"reason":"Interested in AI and technology"}'>
+                <img src="student2.jpg" alt="Mark Santos">
+                <div class="pad">
+                    <h3 class="title">Mark Santos</h3>
+                    <p class="meta">Age: 20 | 4th Year</p>
+                    <p>Course: CS</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="student-modal">
+            <div class="modal-content">
+                <span class="close-btn" onclick="closeModal()">&times;</span>
+                <div id="student-view">
+                    <h2 id="view-name">Name</h2>
+                    <img id="view-img" src="" alt="" style="max-width:150px; border-radius:8px; margin-bottom:16px;">
+                    <div class="info-grid">
+                        <div><strong>Student Number:</strong> <span id="view-student-number"></span></div>
+                        <div><strong>Age:</strong> <span id="view-age"></span></div>
+                        <div><strong>Year / Term:</strong> <span id="view-year"></span></div>
+                        <div><strong>Course:</strong> <span id="view-course"></span></div>
+                        <div><strong>Date of Birth:</strong> <span id="view-dob"></span></div>
+                        <div><strong>Gender:</strong> <span id="view-gender"></span></div>
+                        <div><strong>Contact:</strong> <span id="view-contact"></span></div>
+                        <div><strong>Email:</strong> <span id="view-email"></span></div>
+                        <div><strong>Address:</strong> <span id="view-address"></span></div>
+                        <div><strong>Skills:</strong> <span id="view-skills"></span></div>
+                        <div><strong>Hobbies:</strong> <span id="view-hobbies"></span></div>
+                        <div><strong>Achievements:</strong> <span id="view-achievements"></span></div>
+                        <div><strong>Motto / Quote:</strong> <span id="view-motto"></span></div>
+                        <div><strong>Career Interests:</strong> <span id="view-career"></span></div>
+                        <div class="full-span"><strong>Reason / Fun Fact:</strong> <span id="view-reason"></span></div>
+                        <div class="full-span"><strong>Educational Background:</strong>
+                            <div style="margin-left:16px;">
+                                <div><strong>Elementary:</strong> <span id="view-elementary"></span></div>
+                                <div><strong>Junior High:</strong> <span id="view-junior"></span></div>
+                                <div><strong>Senior High:</strong> <span id="view-senior"></span></div>
+                                <div><strong>College:</strong> <span id="view-college"></span></div>
+                            </div>
+                        </div>
+                <div class="modal-actions">
+                    <button id="btn-to-edit" class="btn-primary" onclick="switchToEdit()">Edit</button>
+                    <button id="btn-delete" class="btn-danger" onclick="deleteStudent()">Delete</button>
+                </div>
+
+            </div>
+        </div>
+
+                <form id="student-edit" class="modal-form" style="display:none;">
+                    <h2>Edit Student Information</h2>
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="edit-name">Full Name</label>
+                            <input type="text" id="edit-name">
+                        </div>
+                        <div class="form-group">
+                            <label for="edit-student-number">Student Number</label>
+                            <input type="text" id="edit-student-number">
+                        </div>
+                        <div class="form-group">
+                            <label for="edit-age">Age</label>
+                            <input type="number" id="edit-age">
+                        </div>
+                        <div class="form-group">
+                            <label for="edit-year">Year / Term</label>
+                            <input type="text" id="edit-year">
+                        </div>
+                        <div class="form-group">
+                            <label for="edit-course">Course / Program</label>
+                            <input type="text" id="edit-course">
+                        </div>
+                        <div class="form-group">
+                            <label for="edit-dob">Date of Birth</label>
+                            <input type="date" id="edit-dob">
+                        </div>
+                        <div class="form-group">
+                            <label for="edit-gender">Gender</label>
+                            <input type="text" id="edit-gender">
+                        </div>
+                        <div class="form-group">
+                            <label for="edit-contact">Contact Number</label>
+                            <input type="text" id="edit-contact">
+                        </div>
+                        <div class="form-group full-width">
+                            <label for="edit-email">Email Address</label>
+                            <input type="email" id="edit-email">
+                        </div>
+                        <div class="form-group full-width">
+                            <label for="edit-address">Address</label>
+                            <input type="text" id="edit-address">
+                        </div>
+                        <div class="form-group full-width">
+                            <label for="edit-skills">Skills / Talents</label>
+                            <input type="text" id="edit-skills">
+                        </div>
+                        <div class="form-group full-width">
+                            <label for="edit-hobbies">Hobbies / Interests</label>
+                            <input type="text" id="edit-hobbies">
+                        </div>
+                        <div class="form-group full-width">
+                            <label for="edit-achievements">Achievements / Awards</label>
+                            <input type="text" id="edit-achievements">
+                        </div>
+                        <div class="form-group full-width">
+                            <label for="edit-motto">Motto / Life Quote</label>
+                            <input type="text" id="edit-motto">
+                        </div>
+                        <div class="form-group full-width">
+                            <label for="edit-img">Image URL</label>
+                            <input type="text" id="edit-img">
+                        </div>
+                        <div class="form-group full-width">
+                            <h4>Educational Background</h4>
+                        </div>
+                        <div class="form-group">
+                            <label for="edit-elementary">Elementary School</label>
+                            <input type="text" id="edit-elementary">
+                        </div>
+                        <div class="form-group">
+                            <label for="edit-junior">Junior High School</label>
+                            <input type="text" id="edit-junior">
+                        </div>
+                        <div class="form-group">
+                            <label for="edit-senior">Senior High School</label>
+                            <input type="text" id="edit-senior">
+                        </div>
+                        <div class="form-group">
+                            <label for="edit-college">College / Current Level</label>
+                            <input type="text" id="edit-college">
+                        </div>
+                        <div class="form-group full-width">
+                            <label for="edit-reason">Reason / Fun Fact</label>
+                            <textarea id="edit-reason" rows="2"></textarea>
+                        </div>
+                        <div class="form-group full-width">
+                            <label>Career Interests (Select all that apply)</label>
+                            <div class="career-options-edit">
+                                <label><input type="checkbox" value="Software Development"> Software Development</label><br>
+                                <label><input type="checkbox" value="Database and Systems Administration"> Database and Systems Administration</label><br>
+                                <label><input type="checkbox" value="Cybersecurity"> Cybersecurity</label><br>
+                                <label><input type="checkbox" value="Artificial Intelligence and Machine Learning"> Artificial Intelligence and Machine Learning</label><br>
+                                <label><input type="checkbox" value="Networking and Cloud Computing"> Networking and Cloud Computing</label><br>
+                                <label><input type="checkbox" value="Data Science and Analytics"> Data Science and Analytics</label><br>
+                                <label><input type="checkbox" value="Web and UX/UI Design"> Web and UX/UI Design</label><br>
+                                <label><input type="checkbox" value="IT Support and Technical Services"> IT Support and Technical Services</label><br>
+                                <label><input type="checkbox" value="Research and Education"> Research and Education</label><br>
+                                <label><input type="checkbox" value="Entrepreneurship and Innovation"> Entrepreneurship and Innovation</label>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-footer">
+                        <button type="button" class="btn-secondary" onclick="cancelEdit()">Cancel</button>
+                        <button type="submit" class="btn-primary">Save Changes</button>
+                    </div>
+                </form>
+
+            </div>
+        </div>
+
+
+        <section id="gallery" class="gallery-section">
+        <h2>GALLERY</h2>
+        <div class="gallery-container">
+        <button class="gallery-arrow left" onclick="prevGallerySlide()">&#10094;</button>
+    
+        <div class="gallery-track-wrapper">
+            <div class="gallery-track">
+                <div class="gallery-card">
+                    <img src="gallery1.jpg" alt="Image 1" onclick="openPopup(this)">
+                    <div class="gallery-info">
+                        <h3>Section LFCA122M06</h3>
+                        <p>During the discussion of<br>
+                        set A in computer laboratory</p>
+                    </div>
+                </div>
+                <div class="gallery-card">
+                    <img src="gallery2.jpg" alt="Image 2" onclick="openPopup(this)">
+                    <div class="gallery-info">
+                        <h3>Section LFCA122M062</h3>
+                        <p>During the discussion of<br>
+                        set A in computer laboratory</p>
+                    </div>
+                </div>
+                <div class="gallery-card">
+                    <img src="gallery3.jpg" alt="Image 3" onclick="openPopup(this)">
+                    <div class="gallery-info">
+                        <h3>Section LFCA122M062</h3>
+                        <p>During the discussion of<br>
+                        set A in computer laboratory</p>
+                    </div>
+                </div>
+                <div class="gallery-card">
+                    <img src="gallery4.jpg" alt="Image 4" onclick="openPopup(this)">
+                    <div class="gallery-info">
+                        <h3>Section LFCA122M06</h3>
+                        <p>During the discussion of<br>
+                        set A in computer laboratory</p>
+                    </div>
+                </div>
+                <div class="gallery-card">
+                    <img src="gallery5.jpg" alt="Image 5" onclick="openPopup(this)">
+                    <div class="gallery-info">
+                        <h3>Section LFCA122M06</h3>
+                        <p>During the discussion of<br>
+                        set A in computer laboratory</p>
+                    </div>
+                </div>
+                <div class="gallery-card">
+                    <img src="image6.jpg" alt="Image 5" onclick="openPopup(this)">
+                    <div class="gallery-info">
+                        <h3>Section LFCA122M06</h3>
+                        <p>Encoding Time</p>
+                    </div>
+                </div>
+                <div class="gallery-card">
+                    <img src="image7.jpg" alt="Image 5" onclick="openPopup(this)">
+                    <div class="gallery-info">
+                        <h3>Section LFCA122M06</h3>
+                        <p>Encoding Time</p>
+                    </div>
+                </div>
+                <div class="gallery-card">
+                    <img src="image8.jpg" alt="Image 5" onclick="openPopup(this)">
+                    <div class="gallery-info">
+                        <h3>Section LFCA122M06</h3>
+                        <p>Encoding Time</p>
+                    </div>
+                </div>
+                <div class="gallery-card">
+                    <img src="image9.jpg" alt="Image 5" onclick="openPopup(this)">
+                    <div class="gallery-info">
+                        <h3>Section LFCA122M06</h3>
+                        <p>Encoding Time</p>
+                    </div>
+                </div>
+                <div class="gallery-card">
+                    <img src="image10.jpg" alt="Image 5" onclick="openPopup(this)">
+                    <div class="gallery-info">
+                        <h3>Section LFCA122M06</h3>
+                        <p>Encoding Time</p>
+                    </div>
+                </div>
+                <div class="gallery-card">
+                    <img src="image11.jpg" alt="Image 5" onclick="openPopup(this)">
+                    <div class="gallery-info">
+                        <h3>Section LFCA122M06</h3>
+                        <p>Encoding Time</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <button class="gallery-arrow right" onclick="nextGallerySlide()">&#10095;</button>
+  </div>
+</section>
+
+<section class="developer-hero" id="developer">
+  <div class="hero-content">
+    <h1>Hi, 👋 I’m <span class="highlight">Jenilyn Salomeo</span></h1>
+    <h2 class="role">Full Stack Developer</h2>
+    <p>
+      I'm passionate about building modern, responsive, and user-friendly web applications.
+      My goal is to create meaningful digital experiences through clean design and efficient code.
+    </p>
+
+    <div class="skills-container">
+  <h3>Skills</h3>
+  <ul class="skills-list">
+    <li>HTML <span class="tooltip">Standard markup language for creating web pages.</span></li>
+    <li>CSS <span class="tooltip">Stylesheet language for designing the look of web pages.</span></li>
+    <li>JavaScript <span class="tooltip">Programming language for interactive web functionality.</span></li>
+    <li>MySQL <span class="tooltip">Relational database system for managing data.</span></li>
+  </ul>
+</div>
+
+<div class="tools-container">
+  <h3>Tools & Technologies</h3>
+  <ul class="tools-list">
+    <li>Visual Studio Code <span class="tooltip">Code editor for writing and debugging code.</span></li>
+    <li>GitHub <span class="tooltip">Platform for version control and collaboration.</span></li>
+    <li>XAMPP <span class="tooltip">Local server environment for testing web apps.</span></li>
+    <li>Canva <span class="tooltip">Tool for creating graphics and designs.</span></li>
+  </ul>
+</div>
+
+
+    <p class="focus"><strong>Focus Areas:</strong> Frontend Development, UI/UX Design, Responsive Web Design, Software Development, Database and System Administration</p>
+    <p class="contact">📧 Contact me: 
+      <a href="mailto:jenilynsalomeo2@gmail.com">ICCTm062@gmail.com</a>
+    </p>
+  </div>
+
+  <div class="hero-image">
+    <img src="developer1.png" alt="Jenilyn Salomeo">
+  </div>
+</section>
+
+<section id="about" class="about-section">
+  <h1>About</h1>
+
+  <div class="vm-container">
+    <div class="vm-card">
+      <h2><i class="fa-solid fa-eye"></i> Vision</h2>
+      <p>"To become the leading premier provider of higher education in Asia."</p>
+    </div>
+
+    <div class="vm-card">
+      <h2><i class="fa-solid fa-bullseye"></i> Mission</h2>
+      <p>
+        "To prepare students for the manifold demands of technological efficiency
+        needed in the field of Information & Communication Technology, the Health
+        Sciences, and the various disciplines of educational pursuits through
+        research, advance studies, and international linkages; and tempers this
+        training with the inculcation of genuine love for work and the virtues of a
+        value-based individual."
+      </p>
+    </div>
+  </div>
+</section>
+
+
+  <section id="contact" class="contact-section">
+    <h1>Contact Us</h1>
+    <h3>For inquiries, please reach out:</h3>
+
+    <div class="contact-info">
+      <p>
+        <i class="fa-solid fa-envelope"></i>
+        <a href="mailto:jenilynsalomeo2@gmail.com">jenilynsalomeo2@gmail.com</a>
+      </p>
+      <p>
+        <i class="fa-solid fa-phone"></i>
+        +63 981 721 4759
+      </p>
+      <p>
+        <i class="fa-brands fa-facebook"></i>
+        <a href="https://www.facebook.com/cutieejenjen" target="_blank">
+          facebook.com/website_inquiries
+        </a>
+      </p>
+    </div>
+  </section>
+    </main>
+
+    <footer>
+        <div>
+            &copy; 2025 Student Directory — All rights reserved.
+        </div>
+    </footer>
+
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+</section>
+</html>
+
